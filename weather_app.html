@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Weather App Homepage</title>
+    <style>
+        /* 1. Patterned Page Background */
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            min-height: 100vh;
+            background-color: #e0f7fa;
+            background-image:
+                radial-gradient(circle at 20% 50%, rgba(255, 255, 255, 0.3) 0%, transparent 50%),
+                radial-gradient(circle at 80% 20%, rgba(255, 255, 255, 0.2) 0%, transparent 50%);
+            background-size: 200px 200px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 20px;
+        }
+
+        /* 2. Gradient Weather Card */
+        .weather-card {
+            background: linear-gradient(135deg, #74b9ff 0%, #0984e3 100%);
+            color: white;
+            padding: 30px;
+            border-radius: 20px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+            width: 320px;
+            text-align: center;
+        }
+
+        /* 4. Floating Weather Icon Animation */
+        .weather-icon {
+            font-size: 80px;
+            margin: 20px 0;
+            animation: float 3s ease-in-out infinite;
+        }
+
+        @keyframes float {
+
+            0%,
+            100% {
+                transform: translateY(0px);
+            }
+
+            50% {
+                transform: translateY(-15px);
+            }
+        }
+
+        .temp {
+            font-size: 48px;
+            font-weight: bold;
+            margin: 10px 0;
+        }
+
+        /* 3. Weekly Forecast Section */
+        .weekly-forecast {
+            display: flex;
+            justify-content: space-between;
+            margin-top: 30px;
+            gap: 10px;
+        }
+
+        .day {
+            background: rgba(255, 255, 255, 0.2);
+            padding: 10px;
+            border-radius: 10px;
+            flex: 1;
+        }
+
+        .day:hover {
+            background: rgba(255, 255, 255, 0.3);
+            transform: scale(1.05);
+            transition: 0.3s;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="weather-card">
+        <h1>My Weather App Homepage</h1>
+        <div class="weather-icon">☀️</div>
+        <div class="temp">32°C</div>
+        <p>Quetta - Sunny</p>
+
+        <div class="weekly-forecast">
+            <div class="day">Mon<br>30°</div>
+            <div class="day">Tue<br>28°</div>
+            <div class="day">Wed<br>31°</div>
+            <div class="day">Thu<br>29°</div>
+            <div class="day">Fri<br>33°</div>
+        </div>
+    </div>
+
+</body>
+
+</html>
